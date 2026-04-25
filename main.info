@@ -1,0 +1,14 @@
+# voice-assistant-robotic-arm
+This project is a voice-controlled robotic arm built using Arduino Uno.
+It performs pick and place operations based on voice commands.
+
+Technologies Used:
+- Arduino Uno
+- C++
+- Voice Module
+- Sensors
+
+Features:
+- Voice-based control
+- Automated object handling
+- Real-time response
